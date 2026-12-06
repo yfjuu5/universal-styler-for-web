@@ -453,6 +453,9 @@ code {
 .aria-\[current\=page\]\:bg-secondary-ghost-hover[aria-current=page] {
     border: 2px #d5bcbc solid;
 }
+.kDAqPLZc[data-d-weight=semibold] {
+    Color: #d0ded4 !important;
+}
 `;
     // State
     const state = {
