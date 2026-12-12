@@ -63,6 +63,24 @@
     width: 320px;
     border-right: 1px #e10000 solid;
 }
+.ps-\[max\(var\(--spacing-token-safe-header-left\)\,0\.5rem\)\] {
+    padding-inline-start: 0;
+    position: relative;
+    top: -9px;
+}
+.rounded-lg {
+    border-radius: var(--radius-lg);
+    border: 1px #e10000 solid;
+}
+.t9odAROC {
+    padding-block: 0;
+    padding-inline: 0;
+    border-Bottom: 1px #c6adad solid;
+}
+.pb-8 {
+    padding-bottom: 0;
+    margin: 0;
+}
 /*----------------------------------------*/
 .text-user-message {
     color: #00bdff;
@@ -112,11 +130,6 @@ div.group\/user-message.flex.w-full.flex-col.gap-1.items-end
     padding-bottom: 0;
     border-top: 1px #cbb3b3 solid;
     justify-content: center;
-}
-.pb-8 {
-    padding-bottom: 0px;
-    border: 1px #d3c0c0 solid;
-    margin: 0;
 }
 .Text-lIMP0_ {
     --text-base-color: #e7a900;
@@ -545,6 +558,7 @@ code {
 .nTD287Nb {
     padding-block: 0;
 }
+/*----------------------------------------*/
 `;
     // State
     const state = {
