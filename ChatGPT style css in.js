@@ -43,7 +43,7 @@
 ,div.text-center.text-xs.text-pretty.text-codex-description.select-none.min-h-6.px-toolbar.pb-2
 ,.py-4
 ,#_r_13o_ .group\/titlebar
-,.\[-webkit-app-region\:initial\]
+,.\[contain\:layout_style\]
 ,button[data-sidebar-destination='builtin:skills']
 ,button[data-sidebar-destination='builtin:codex']
 ,.mt-3
@@ -53,11 +53,6 @@
 ,.border-button-outline
 ,button[aria-label='Scroll to bottom']
 ,.banner-cPVvz7
-/* ,.\[contain\:layout_style\] */
-/* ,.\[-webkit-app-region\:initial\] */
-/* ,.\[anchor-scope\:--titlebar-end-controls\] */
-/* ,.ps-2 */
-/* ,.h-\[var\(--app-shell-titlebar-height\,var\(--height-toolbar\)\)\] */
 ,.transition-opacity
 {
     display: none !important;
