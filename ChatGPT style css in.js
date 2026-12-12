@@ -40,10 +40,10 @@
 }
 /*----------------------------------------*/
 .bg-transparent > .group\/titlebar
+,.\[contain\:layout_style\]
 ,div.text-center.text-xs.text-pretty.text-codex-description.select-none.min-h-6.px-toolbar.pb-2
 ,.py-4
 ,#_r_13o_ .group\/titlebar
-,.\[contain\:layout_style\]
 ,button[data-sidebar-destination='builtin:skills']
 ,button[data-sidebar-destination='builtin:codex']
 ,.mt-3
@@ -58,6 +58,12 @@
     display: none !important;
 }
 
+/*----------------------------------------*/
+.w-65 {
+    width: 320px;
+    border-right: 1px #e10000 solid;
+}
+/*----------------------------------------*/
 .text-user-message {
     color: #00bdff;
     border: 1px #e10000 solid;
