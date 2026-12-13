@@ -149,11 +149,6 @@ div.group\/user-message.flex.w-full.flex-col.gap-1.items-end
     border-top: 1px #cbb3b3 solid;
     justify-content: center;
 }
-.pb-8 {
-    padding-bottom: 0px;
-    border: 1px #d3c0c0 solid;
-    margin: 0;
-}
 .Text-lIMP0_ {
     --text-base-color: #e7a900;
     text-align: center;
