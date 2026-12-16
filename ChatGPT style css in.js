@@ -257,7 +257,7 @@ h2.TextBase-hXhSqg.Title-HRvkwB{
     color: #de9500;
     font-size: 22px;
 }
-    
+
 .Title-mwq_Iy[data-d-size=xl] {
     Color: #e10000 !important;
 }
@@ -408,7 +408,7 @@ code {
 /*lst----------------------------------------*/
 p[data-d-component="text"][data-d-text-flow] {
     color: #ea8800;
-    font-size: 20px;
+    font-size: 21px;
     margin:0;
 }
 [data-d-size=lg]{
@@ -475,7 +475,10 @@ div[data-d-component="math"][data-d-block] {
     padding:0;
     border-Bottom: 1px #00ace1 solid;
 }
-/*----------------------------------------*/
+[data-d-size=md]{
+    Color: #02d200;
+    margin: 0;
+}
 `;
     // State
     const state = {
