@@ -478,6 +478,15 @@ div[data-d-component="math"][data-d-block] {
 [data-d-size=md]{
     Color: #02d200;
     margin: 0;
+    Font-size: 21px;
+}
+blockquote, q {
+    border-top: 1px #859eff solid;
+    border-bottom: 1px #859eff solid;
+    border-left: 4px #00d412 solid;
+    border-right: 4px #00d412 solid;
+    padding-top: 1px;
+    padding-Bottom: 4px;
 }
 `;
     // State
