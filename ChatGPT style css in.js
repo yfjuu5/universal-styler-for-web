@@ -410,6 +410,7 @@ p[data-d-component="text"][data-d-text-flow] {
     color: #ea8800;
     font-size: 21px;
     margin:0;
+    text-align: center;
 }
 [data-d-size=lg]{
     Color: #02d200;
@@ -483,8 +484,8 @@ div[data-d-component="math"][data-d-block] {
 blockquote, q {
     border-top: 1px #859eff solid;
     border-bottom: 1px #859eff solid;
-    border-left: 4px #00d412 solid;
-    border-right: 4px #00d412 solid;
+    border-left: 4px #00c2d4 solid;
+    border-right: 4px #00c2d4 solid;
     padding-top: 1px;
     padding-Bottom: 4px;
 }
