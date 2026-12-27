@@ -241,14 +241,8 @@ h2.TextBase-hXhSqg.Title-HRvkwB{
 .py-2\.5 {
     padding-block: 0;
 }
-.List-rH8nmc[data-d-marker-layout=native][data-d-marker=number] {
-    align-items: center;
-}
 .MainContentFrame-sss8BP {
     margin-top: 0;
-}
-.List-rH8nmc[data-d-marker-layout=native] {
-    padding-inline-start: 30px;
 }
 .Title-HRvkwB[data-d-size=sm] {
     Color: #1cc300 !important;
@@ -258,7 +252,7 @@ h2.TextBase-hXhSqg.Title-HRvkwB{
     color: #de9500;
     font-size: 22px;
 }
-
+    
 .Title-mwq_Iy[data-d-size=xl] {
     Color: #e10000 !important;
 }
@@ -305,9 +299,6 @@ code {
 }
 .Box-IGz62a[data-d-align=center] {
     align-self: center;
-}
-.List-GOP23i[data-d-marker-layout=native][data-d-marker=number] {
-    align-items: center;
 }
 /*lst v yfjuu5----------------------------------------*/
 .TextBase-kDAqPL {
@@ -434,6 +425,10 @@ p[data-d-component="text"][data-d-text-flow] {
     list-style-type: decimal;
     align-items: center;
     margin: 1px;
+}
+[data-d-marker-layout=native][data-d-marker=number] {
+    list-style-type: decimal;
+    align-items: center;
 }
 .wYmJMwYj {
     padding-top: 0;
