@@ -54,6 +54,7 @@
 ,button[aria-label='Scroll to bottom']
 ,.banner-cPVvz7
 ,.transition-opacity
+,.text-pretty
 {
     display: none !important;
 }
